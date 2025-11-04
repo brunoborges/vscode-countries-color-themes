@@ -1,0 +1,78 @@
+{
+  "name": "Kente Celebration",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F5E6D3",
+    "editor.foreground": "#000000",
+    "editor.lineHighlightBackground": "#EBDCC8",
+    "editor.selectionBackground": "#FCD116",
+    "editor.inactiveSelectionBackground": "#FCD11650",
+    "editorCursor.foreground": "#CE1126",
+    "editorWhitespace.foreground": "#D8CFC0",
+    
+    "sideBar.background": "#EBDCC8",
+    "sideBar.foreground": "#000000",
+    "sideBar.border": "#006B3F",
+    "sideBarTitle.foreground": "#000000",
+    "sideBarSectionHeader.background": "#E2D0B8",
+    "sideBarSectionHeader.foreground": "#000000",
+    
+    "activityBar.background": "#E2D0B8",
+    "activityBar.foreground": "#000000",
+    "activityBar.border": "#006B3F",
+    "activityBarBadge.background": "#CE1126",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FCD116",
+    "list.activeSelectionForeground": "#000000",
+    "list.inactiveSelectionBackground": "#E2D0B8",
+    "list.inactiveSelectionForeground": "#000000",
+    "list.hoverBackground": "#EBDCC8",
+    "list.focusBackground": "#FCD116",
+    "list.focusForeground": "#000000",
+    
+    "button.background": "#CE1126",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#A80E1E",
+    "button.border": "#006B3F",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#000000",
+    "input.border": "#006B3F",
+    
+    "tab.activeBackground": "#F5E6D3",
+    "tab.activeForeground": "#000000",
+    "tab.inactiveBackground": "#E2D0B8",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#006B3F",
+    "tab.activeBorder": "#8B00FF",
+    
+    "titleBar.activeBackground": "#006B3F",
+    "titleBar.activeForeground": "#FCD116",
+    "titleBar.inactiveBackground": "#005530",
+    "titleBar.inactiveForeground": "#E2D0B8",
+    
+    "statusBar.background": "#006B3F",
+    "statusBar.foreground": "#FCD116",
+    
+    "panel.background": "#F5E6D3",
+    "panel.border": "#006B3F",
+    "panelTitle.activeBorder": "#8B00FF",
+    
+    "menu.background": "#F5E6D3",
+    "menu.selectionBackground": "#FCD116",
+    "menu.selectionForeground": "#000000",
+    "menu.border": "#006B3F",
+    
+    "focusBorder": "#8B00FF",
+    "foreground": "#000000"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#006B3F", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#CE1126", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FF8C00"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#FCD116"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#8B00FF"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#00B2A9", "fontStyle": "bold"}}
+  ]
+}

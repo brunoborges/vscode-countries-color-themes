@@ -1,0 +1,78 @@
+{
+  "name": "Incan Heritage",
+  "type": "light",
+  "colors": {
+    "editor.background": "#8B7355",
+    "editor.foreground": "#FFFFFF",
+    "editor.lineHighlightBackground": "#9B8365",
+    "editor.selectionBackground": "#FFD700",
+    "editor.inactiveSelectionBackground": "#FFD70030",
+    "editorCursor.foreground": "#D91023",
+    "editorWhitespace.foreground": "#A59375",
+    
+    "sideBar.background": "#7B6345",
+    "sideBar.foreground": "#FFFFFF",
+    "sideBar.border": "#4169E1",
+    "sideBarTitle.foreground": "#FFD700",
+    "sideBarSectionHeader.background": "#8B7355",
+    "sideBarSectionHeader.foreground": "#FFFFFF",
+    
+    "activityBar.background": "#6B5335",
+    "activityBar.foreground": "#FFFFFF",
+    "activityBar.border": "#4169E1",
+    "activityBarBadge.background": "#D91023",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FFD700",
+    "list.activeSelectionForeground": "#7B3F00",
+    "list.inactiveSelectionBackground": "#9B8365",
+    "list.inactiveSelectionForeground": "#FFFFFF",
+    "list.hoverBackground": "#9B8365",
+    "list.focusBackground": "#FFD700",
+    "list.focusForeground": "#7B3F00",
+    
+    "button.background": "#D91023",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#B80D1D",
+    "button.border": "#4169E1",
+    
+    "input.background": "#9B8365",
+    "input.foreground": "#FFFFFF",
+    "input.border": "#4169E1",
+    
+    "tab.activeBackground": "#8B7355",
+    "tab.activeForeground": "#FFFFFF",
+    "tab.inactiveBackground": "#7B6345",
+    "tab.inactiveForeground": "#CCCCCC",
+    "tab.border": "#4169E1",
+    "tab.activeBorder": "#FFD700",
+    
+    "titleBar.activeBackground": "#D91023",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#B80D1D",
+    "titleBar.inactiveForeground": "#CCCCCC",
+    
+    "statusBar.background": "#D91023",
+    "statusBar.foreground": "#FFFFFF",
+    
+    "panel.background": "#8B7355",
+    "panel.border": "#4169E1",
+    "panelTitle.activeBorder": "#FFD700",
+    
+    "menu.background": "#8B7355",
+    "menu.selectionBackground": "#FFD700",
+    "menu.selectionForeground": "#7B3F00",
+    "menu.border": "#4169E1",
+    
+    "focusBorder": "#FFD700",
+    "foreground": "#FFFFFF"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#228B22", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#D91023", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FF8C00"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#FFD700"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#4169E1"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#FFFFFF", "fontStyle": "bold"}}
+  ]
+}

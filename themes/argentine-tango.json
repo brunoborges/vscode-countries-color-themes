@@ -1,0 +1,78 @@
+{
+  "name": "Tango Passion",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F4E8DD",
+    "editor.foreground": "#4A4A4A",
+    "editor.lineHighlightBackground": "#EBD9C8",
+    "editor.selectionBackground": "#74ACDF",
+    "editor.inactiveSelectionBackground": "#74ACDF50",
+    "editorCursor.foreground": "#DC143C",
+    "editorWhitespace.foreground": "#D8CFC0",
+    
+    "sideBar.background": "#EBD9C8",
+    "sideBar.foreground": "#4A4A4A",
+    "sideBar.border": "#74ACDF",
+    "sideBarTitle.foreground": "#4A4A4A",
+    "sideBarSectionHeader.background": "#E2CDB8",
+    "sideBarSectionHeader.foreground": "#4A4A4A",
+    
+    "activityBar.background": "#E2CDB8",
+    "activityBar.foreground": "#4A4A4A",
+    "activityBar.border": "#74ACDF",
+    "activityBarBadge.background": "#DC143C",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#74ACDF",
+    "list.activeSelectionForeground": "#4A4A4A",
+    "list.inactiveSelectionBackground": "#E2CDB8",
+    "list.inactiveSelectionForeground": "#4A4A4A",
+    "list.hoverBackground": "#EBD9C8",
+    "list.focusBackground": "#74ACDF",
+    "list.focusForeground": "#4A4A4A",
+    
+    "button.background": "#DC143C",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#C41133",
+    "button.border": "#74ACDF",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#4A4A4A",
+    "input.border": "#74ACDF",
+    
+    "tab.activeBackground": "#F4E8DD",
+    "tab.activeForeground": "#4A4A4A",
+    "tab.inactiveBackground": "#E2CDB8",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#74ACDF",
+    "tab.activeBorder": "#FCBF49",
+    
+    "titleBar.activeBackground": "#74ACDF",
+    "titleBar.activeForeground": "#4A4A4A",
+    "titleBar.inactiveBackground": "#A3C8E8",
+    "titleBar.inactiveForeground": "#666666",
+    
+    "statusBar.background": "#74ACDF",
+    "statusBar.foreground": "#4A4A4A",
+    
+    "panel.background": "#F4E8DD",
+    "panel.border": "#74ACDF",
+    "panelTitle.activeBorder": "#DC143C",
+    
+    "menu.background": "#F4E8DD",
+    "menu.selectionBackground": "#74ACDF",
+    "menu.selectionForeground": "#4A4A4A",
+    "menu.border": "#74ACDF",
+    
+    "focusBorder": "#FCBF49",
+    "foreground": "#4A4A4A"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#2A9D8F", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#74ACDF", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#DC143C"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#FCBF49"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#2A9D8F"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#E85D04", "fontStyle": "bold"}}
+  ]
+}

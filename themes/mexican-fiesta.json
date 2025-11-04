@@ -1,0 +1,78 @@
+{
+  "name": "Mexican Fiesta",
+  "type": "light",
+  "colors": {
+    "editor.background": "#FFFEF2",
+    "editor.foreground": "#006847",
+    "editor.lineHighlightBackground": "#FFF9E8",
+    "editor.selectionBackground": "#FCD116",
+    "editor.inactiveSelectionBackground": "#FCD11650",
+    "editorCursor.foreground": "#CE1126",
+    "editorWhitespace.foreground": "#E8E0D5",
+    
+    "sideBar.background": "#FFF9E8",
+    "sideBar.foreground": "#006847",
+    "sideBar.border": "#00A4E4",
+    "sideBarTitle.foreground": "#006847",
+    "sideBarSectionHeader.background": "#FFF3D8",
+    "sideBarSectionHeader.foreground": "#006847",
+    
+    "activityBar.background": "#FFF3D8",
+    "activityBar.foreground": "#006847",
+    "activityBar.border": "#00A4E4",
+    "activityBarBadge.background": "#FF6B9D",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FCD116",
+    "list.activeSelectionForeground": "#006847",
+    "list.inactiveSelectionBackground": "#FFF3D8",
+    "list.inactiveSelectionForeground": "#006847",
+    "list.hoverBackground": "#FFF9E8",
+    "list.focusBackground": "#FCD116",
+    "list.focusForeground": "#006847",
+    
+    "button.background": "#CE1126",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#A80E1E",
+    "button.border": "#00A4E4",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#006847",
+    "input.border": "#00A4E4",
+    
+    "tab.activeBackground": "#FFFEF2",
+    "tab.activeForeground": "#006847",
+    "tab.inactiveBackground": "#FFF3D8",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#00A4E4",
+    "tab.activeBorder": "#FF6B9D",
+    
+    "titleBar.activeBackground": "#CE1126",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#A80E1E",
+    "titleBar.inactiveForeground": "#FFF9E8",
+    
+    "statusBar.background": "#006847",
+    "statusBar.foreground": "#FCD116",
+    
+    "panel.background": "#FFFEF2",
+    "panel.border": "#00A4E4",
+    "panelTitle.activeBorder": "#FF6B9D",
+    
+    "menu.background": "#FFFEF2",
+    "menu.selectionBackground": "#FCD116",
+    "menu.selectionForeground": "#006847",
+    "menu.border": "#00A4E4",
+    
+    "focusBorder": "#CE1126",
+    "foreground": "#006847"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#006847", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#CE1126", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FCD116"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#9B26AF"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#00A4E4"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#F15A29", "fontStyle": "bold"}}
+  ]
+}

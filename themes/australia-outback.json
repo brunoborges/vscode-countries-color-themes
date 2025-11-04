@@ -1,0 +1,78 @@
+{
+  "name": "Outback Dreams",
+  "type": "light",
+  "colors": {
+    "editor.background": "#E4D5B7",
+    "editor.foreground": "#4A4A4A",
+    "editor.lineHighlightBackground": "#D9C8A5",
+    "editor.selectionBackground": "#00B2A9",
+    "editor.inactiveSelectionBackground": "#00B2A950",
+    "editorCursor.foreground": "#C8102E",
+    "editorWhitespace.foreground": "#CFC0A8",
+    
+    "sideBar.background": "#D9C8A5",
+    "sideBar.foreground": "#4A4A4A",
+    "sideBar.border": "#00008B",
+    "sideBarTitle.foreground": "#4A4A4A",
+    "sideBarSectionHeader.background": "#CFC098",
+    "sideBarSectionHeader.foreground": "#4A4A4A",
+    
+    "activityBar.background": "#CFC098",
+    "activityBar.foreground": "#4A4A4A",
+    "activityBar.border": "#00008B",
+    "activityBarBadge.background": "#C8102E",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#00B2A9",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.inactiveSelectionBackground": "#CFC098",
+    "list.inactiveSelectionForeground": "#4A4A4A",
+    "list.hoverBackground": "#D9C8A5",
+    "list.focusBackground": "#00B2A9",
+    "list.focusForeground": "#FFFFFF",
+    
+    "button.background": "#C8102E",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#A50D25",
+    "button.border": "#00008B",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#4A4A4A",
+    "input.border": "#00008B",
+    
+    "tab.activeBackground": "#E4D5B7",
+    "tab.activeForeground": "#4A4A4A",
+    "tab.inactiveBackground": "#CFC098",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#00008B",
+    "tab.activeBorder": "#FFD700",
+    
+    "titleBar.activeBackground": "#C8102E",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#A50D25",
+    "titleBar.inactiveForeground": "#D9C8A5",
+    
+    "statusBar.background": "#00008B",
+    "statusBar.foreground": "#FFD700",
+    
+    "panel.background": "#E4D5B7",
+    "panel.border": "#00008B",
+    "panelTitle.activeBorder": "#00B2A9",
+    
+    "menu.background": "#E4D5B7",
+    "menu.selectionBackground": "#00B2A9",
+    "menu.selectionForeground": "#FFFFFF",
+    "menu.border": "#00008B",
+    
+    "focusBorder": "#FFD700",
+    "foreground": "#4A4A4A"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#006A4E", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#C8102E", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FF6B35"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#FFD700"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#00B2A9"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#00008B", "fontStyle": "bold"}}
+  ]
+}

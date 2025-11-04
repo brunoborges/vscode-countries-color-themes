@@ -1,0 +1,78 @@
+{
+  "name": "Japanese Zen Garden",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#2C2416",
+    "editor.foreground": "#F4F1E8",
+    "editor.lineHighlightBackground": "#3A3426",
+    "editor.selectionBackground": "#FFB7C5",
+    "editor.inactiveSelectionBackground": "#FFB7C550",
+    "editorCursor.foreground": "#E63946",
+    "editorWhitespace.foreground": "#4A4436",
+    
+    "sideBar.background": "#1C1810",
+    "sideBar.foreground": "#F4F1E8",
+    "sideBar.border": "#4A5859",
+    "sideBarTitle.foreground": "#FFB7C5",
+    "sideBarSectionHeader.background": "#2C2416",
+    "sideBarSectionHeader.foreground": "#F4F1E8",
+    
+    "activityBar.background": "#0C0C08",
+    "activityBar.foreground": "#F4F1E8",
+    "activityBar.border": "#4A5859",
+    "activityBarBadge.background": "#E63946",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FFB7C5",
+    "list.activeSelectionForeground": "#2C2416",
+    "list.inactiveSelectionBackground": "#3A3426",
+    "list.inactiveSelectionForeground": "#F4F1E8",
+    "list.hoverBackground": "#3A3426",
+    "list.focusBackground": "#FFB7C5",
+    "list.focusForeground": "#2C2416",
+    
+    "button.background": "#E63946",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#C82E38",
+    "button.border": "#4A5859",
+    
+    "input.background": "#3A3426",
+    "input.foreground": "#F4F1E8",
+    "input.border": "#4A5859",
+    
+    "tab.activeBackground": "#2C2416",
+    "tab.activeForeground": "#F4F1E8",
+    "tab.inactiveBackground": "#1C1810",
+    "tab.inactiveForeground": "#8B7355",
+    "tab.border": "#4A5859",
+    "tab.activeBorder": "#FFB7C5",
+    
+    "titleBar.activeBackground": "#1C1810",
+    "titleBar.activeForeground": "#F4F1E8",
+    "titleBar.inactiveBackground": "#0C0C08",
+    "titleBar.inactiveForeground": "#8B7355",
+    
+    "statusBar.background": "#1C1810",
+    "statusBar.foreground": "#FFB7C5",
+    
+    "panel.background": "#2C2416",
+    "panel.border": "#4A5859",
+    "panelTitle.activeBorder": "#E63946",
+    
+    "menu.background": "#2C2416",
+    "menu.selectionBackground": "#FFB7C5",
+    "menu.selectionForeground": "#2C2416",
+    "menu.border": "#4A5859",
+    
+    "focusBorder": "#E63946",
+    "foreground": "#F4F1E8"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#006B54", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#E63946", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FFB7C5"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#8B4513"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#F4F1E8"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#4A5859", "fontStyle": "bold"}}
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Highland Mist",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#4A5859",
+    "editor.foreground": "#E8E3D8",
+    "editor.lineHighlightBackground": "#5A6869",
+    "editor.selectionBackground": "#702963",
+    "editor.inactiveSelectionBackground": "#70296330",
+    "editorCursor.foreground": "#FFFFFF",
+    "editorWhitespace.foreground": "#6A7879",
+    
+    "sideBar.background": "#3A4849",
+    "sideBar.foreground": "#E8E3D8",
+    "sideBar.border": "#006B3F",
+    "sideBarTitle.foreground": "#FFFFFF",
+    "sideBarSectionHeader.background": "#4A5859",
+    "sideBarSectionHeader.foreground": "#E8E3D8",
+    
+    "activityBar.background": "#2A3839",
+    "activityBar.foreground": "#E8E3D8",
+    "activityBar.border": "#006B3F",
+    "activityBarBadge.background": "#702963",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#702963",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.inactiveSelectionBackground": "#5A6869",
+    "list.inactiveSelectionForeground": "#E8E3D8",
+    "list.hoverBackground": "#5A6869",
+    "list.focusBackground": "#702963",
+    "list.focusForeground": "#FFFFFF",
+    
+    "button.background": "#0065BF",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#0056A0",
+    "button.border": "#702963",
+    
+    "input.background": "#5A6869",
+    "input.foreground": "#E8E3D8",
+    "input.border": "#006B3F",
+    
+    "tab.activeBackground": "#4A5859",
+    "tab.activeForeground": "#FFFFFF",
+    "tab.inactiveBackground": "#3A4849",
+    "tab.inactiveForeground": "#A0A0A0",
+    "tab.border": "#006B3F",
+    "tab.activeBorder": "#702963",
+    
+    "titleBar.activeBackground": "#2A3839",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#1A2829",
+    "titleBar.inactiveForeground": "#8B9BA6",
+    
+    "statusBar.background": "#0065BF",
+    "statusBar.foreground": "#FFFFFF",
+    
+    "panel.background": "#4A5859",
+    "panel.border": "#006B3F",
+    "panelTitle.activeBorder": "#702963",
+    
+    "menu.background": "#4A5859",
+    "menu.selectionBackground": "#702963",
+    "menu.selectionForeground": "#FFFFFF",
+    "menu.border": "#006B3F",
+    
+    "focusBorder": "#DC143C",
+    "foreground": "#E8E3D8"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#006B3F", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#0065BF", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#DC143C"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#8B4513"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#702963"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#FFFFFF", "fontStyle": "bold"}}
+  ]
+}

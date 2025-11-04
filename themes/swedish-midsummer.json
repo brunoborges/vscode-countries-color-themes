@@ -1,0 +1,77 @@
+{
+  "name": "Swedish Midsummer",
+  "type": "light",
+  "colors": {
+    "editor.background": "#FFFFFF",
+    "editor.foreground": "#000000",
+    "editor.lineHighlightBackground": "#F8F8F8",
+    "editor.selectionBackground": "#FECC00",
+    "editor.inactiveSelectionBackground": "#FECC0050",
+    "editorCursor.foreground": "#005293",
+    "editorWhitespace.foreground": "#E0E0E0",
+    
+    "sideBar.background": "#F4E8DD",
+    "sideBar.foreground": "#000000",
+    "sideBar.border": "#8B9BA6",
+    "sideBarTitle.foreground": "#000000",
+    "sideBarSectionHeader.background": "#EAE0D5",
+    "sideBarSectionHeader.foreground": "#000000",
+    
+    "activityBar.background": "#EAE0D5",
+    "activityBar.foreground": "#000000",
+    "activityBar.border": "#8B9BA6",
+    "activityBarBadge.background": "#005293",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FECC00",
+    "list.activeSelectionForeground": "#000000",
+    "list.inactiveSelectionBackground": "#EAE0D5",
+    "list.inactiveSelectionForeground": "#000000",
+    "list.hoverBackground": "#F4E8DD",
+    "list.focusBackground": "#FECC00",
+    "list.focusForeground": "#000000",
+    
+    "button.background": "#005293",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#003D6E",
+    "button.border": "#8B9BA6",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#000000",
+    "input.border": "#8B9BA6",
+    
+    "tab.activeBackground": "#FFFFFF",
+    "tab.activeForeground": "#000000",
+    "tab.inactiveBackground": "#EAE0D5",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#8B9BA6",
+    "tab.activeBorder": "#FECC00",
+    
+    "titleBar.activeBackground": "#005293",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#3D7ABD",
+    "titleBar.inactiveForeground": "#E0E0E0",
+    
+    "statusBar.background": "#005293",
+    "statusBar.foreground": "#FFFFFF",
+    
+    "panel.background": "#FFFFFF",
+    "panel.border": "#8B9BA6",
+    "panelTitle.activeBorder": "#FECC00",
+    
+    "menu.background": "#FFFFFF",
+    "menu.selectionBackground": "#FECC00",
+    "menu.border": "#8B9BA6",
+    
+    "focusBorder": "#005293",
+    "foreground": "#000000"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#76B82A", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#005293", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#DA2128"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#FECC00"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#4A90A4"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#8B9BA6", "fontStyle": "bold"}}
+  ]
+}

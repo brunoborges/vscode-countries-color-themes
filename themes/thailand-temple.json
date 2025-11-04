@@ -1,0 +1,77 @@
+{
+  "name": "Bangkok Temple",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F5DEB3",
+    "editor.foreground": "#2D2A4A",
+    "editor.lineHighlightBackground": "#EDD6A5",
+    "editor.selectionBackground": "#FFD700",
+    "editor.inactiveSelectionBackground": "#FFD70050",
+    "editorCursor.foreground": "#ED1C24",
+    "editorWhitespace.foreground": "#d4c49a",
+    
+    "sideBar.background": "#EDD6A5",
+    "sideBar.foreground": "#2D2A4A",
+    "sideBar.border": "#8B7355",
+    "sideBarTitle.foreground": "#2D2A4A",
+    "sideBarSectionHeader.background": "#E5CE97",
+    "sideBarSectionHeader.foreground": "#2D2A4A",
+    
+    "activityBar.background": "#E5CE97",
+    "activityBar.foreground": "#2D2A4A",
+    "activityBar.border": "#8B7355",
+    "activityBarBadge.background": "#ED1C24",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FFD700",
+    "list.activeSelectionForeground": "#2D2A4A",
+    "list.inactiveSelectionBackground": "#E5CE97",
+    "list.inactiveSelectionForeground": "#2D2A4A",
+    "list.hoverBackground": "#EDD6A5",
+    "list.focusBackground": "#FFD700",
+    "list.focusForeground": "#2D2A4A",
+    
+    "button.background": "#ED1C24",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#C4161E",
+    "button.border": "#8B7355",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#2D2A4A",
+    "input.border": "#8B7355",
+    
+    "tab.activeBackground": "#F5DEB3",
+    "tab.activeForeground": "#2D2A4A",
+    "tab.inactiveBackground": "#E5CE97",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#8B7355",
+    "tab.activeBorder": "#FFD700",
+    
+    "titleBar.activeBackground": "#2D2A4A",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#4A4766",
+    "titleBar.inactiveForeground": "#CCCCCC",
+    
+    "statusBar.background": "#2D2A4A",
+    "statusBar.foreground": "#FFFFFF",
+    
+    "panel.background": "#F5DEB3",
+    "panel.border": "#8B7355",
+    "panelTitle.activeBorder": "#FFD700",
+    
+    "menu.background": "#F5DEB3",
+    "menu.selectionBackground": "#FFD700",
+    "menu.border": "#8B7355",
+    
+    "focusBorder": "#ED1C24",
+    "foreground": "#2D2A4A"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#00A651", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#ED1C24", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FF8C00"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#2D2A4A"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#00B2A9"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#FFD700", "fontStyle": "bold"}}
+  ]
+}

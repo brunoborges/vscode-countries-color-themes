@@ -1,0 +1,78 @@
+{
+  "name": "Moroccan Medina",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F4E8C1",
+    "editor.foreground": "#1A1A2E",
+    "editor.lineHighlightBackground": "#EBD9B0",
+    "editor.selectionBackground": "#4A90A4",
+    "editor.inactiveSelectionBackground": "#4A90A450",
+    "editorCursor.foreground": "#C85A54",
+    "editorWhitespace.foreground": "#d4c9a8",
+    
+    "sideBar.background": "#EBD9B0",
+    "sideBar.foreground": "#1A1A2E",
+    "sideBar.border": "#8B4513",
+    "sideBarTitle.foreground": "#1A1A2E",
+    "sideBarSectionHeader.background": "#E2CFA0",
+    "sideBarSectionHeader.foreground": "#1A1A2E",
+    
+    "activityBar.background": "#E2CFA0",
+    "activityBar.foreground": "#1A1A2E",
+    "activityBar.border": "#8B4513",
+    "activityBarBadge.background": "#C85A54",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#4A90A4",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.inactiveSelectionBackground": "#E2CFA0",
+    "list.inactiveSelectionForeground": "#1A1A2E",
+    "list.hoverBackground": "#EBD9B0",
+    "list.focusBackground": "#4A90A4",
+    "list.focusForeground": "#FFFFFF",
+    
+    "button.background": "#C85A54",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#B04A44",
+    "button.border": "#8B4513",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#1A1A2E",
+    "input.border": "#8B4513",
+    
+    "tab.activeBackground": "#F4E8C1",
+    "tab.activeForeground": "#1A1A2E",
+    "tab.inactiveBackground": "#E2CFA0",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#8B4513",
+    "tab.activeBorder": "#4A90A4",
+    
+    "titleBar.activeBackground": "#C85A54",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#B04A44",
+    "titleBar.inactiveForeground": "#EBD9B0",
+    
+    "statusBar.background": "#C85A54",
+    "statusBar.foreground": "#FFFFFF",
+    
+    "panel.background": "#F4E8C1",
+    "panel.border": "#8B4513",
+    "panelTitle.activeBorder": "#4A90A4",
+    
+    "menu.background": "#F4E8C1",
+    "menu.selectionBackground": "#4A90A4",
+    "menu.selectionForeground": "#FFFFFF",
+    "menu.border": "#8B4513",
+    
+    "focusBorder": "#D4AF37",
+    "foreground": "#1A1A2E"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#2C5F2D", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#C85A54", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#E97451"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#D4AF37"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#4A90A4"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#8B4513", "fontStyle": "bold"}}
+  ]
+}

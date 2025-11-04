@@ -1,0 +1,81 @@
+{
+  "name": "Hanoi Silk Road",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F5E6D3",
+    "editor.foreground": "#5D4037",
+    "editor.lineHighlightBackground": "#EBD9C5",
+    "editor.selectionBackground": "#FFCD00",
+    "editor.inactiveSelectionBackground": "#FFCD0050",
+    "editorCursor.foreground": "#DA251D",
+    "editorWhitespace.foreground": "#c5b8a8",
+    
+    "sideBar.background": "#EBD9C5",
+    "sideBar.foreground": "#5D4037",
+    "sideBar.border": "#8B4513",
+    "sideBarTitle.foreground": "#5D4037",
+    "sideBarSectionHeader.background": "#E0CFB8",
+    "sideBarSectionHeader.foreground": "#5D4037",
+    
+    "activityBar.background": "#E0CFB8",
+    "activityBar.foreground": "#5D4037",
+    "activityBar.border": "#8B4513",
+    "activityBarBadge.background": "#DA251D",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FFCD00",
+    "list.activeSelectionForeground": "#5D4037",
+    "list.inactiveSelectionBackground": "#E0CFB8",
+    "list.inactiveSelectionForeground": "#5D4037",
+    "list.hoverBackground": "#EBD9C5",
+    "list.focusBackground": "#FFCD00",
+    "list.focusForeground": "#5D4037",
+    
+    "button.background": "#DA251D",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#B01E18",
+    "button.border": "#8B4513",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#5D4037",
+    "input.border": "#8B4513",
+    "input.placeholderForeground": "#8B7355",
+    
+    "tab.activeBackground": "#F5E6D3",
+    "tab.activeForeground": "#5D4037",
+    "tab.inactiveBackground": "#E0CFB8",
+    "tab.inactiveForeground": "#8B7355",
+    "tab.border": "#8B4513",
+    "tab.activeBorder": "#DA251D",
+    
+    "titleBar.activeBackground": "#DA251D",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#B01E18",
+    "titleBar.inactiveForeground": "#E0CFB8",
+    
+    "statusBar.background": "#DA251D",
+    "statusBar.foreground": "#FFFFFF",
+    "statusBar.border": "#8B4513",
+    
+    "panel.background": "#F5E6D3",
+    "panel.border": "#8B4513",
+    "panelTitle.activeBorder": "#FFCD00",
+    "panelTitle.activeForeground": "#5D4037",
+    
+    "menu.background": "#F5E6D3",
+    "menu.foreground": "#5D4037",
+    "menu.selectionBackground": "#FFCD00",
+    "menu.border": "#8B4513",
+    
+    "focusBorder": "#DA251D",
+    "foreground": "#5D4037"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#2E7D32", "fontStyle": "italic"}},
+    {"scope": ["keyword", "storage"], "settings": {"foreground": "#DA251D", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FF6F00"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#8B4513"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#00ACC1"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#5D4037", "fontStyle": "bold"}}
+  ]
+}

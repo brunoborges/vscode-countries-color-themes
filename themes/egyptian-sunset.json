@@ -1,0 +1,78 @@
+{
+  "name": "Egyptian Sunset",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#4A4A4A",
+    "editor.foreground": "#F5E6D3",
+    "editor.lineHighlightBackground": "#5A5A5A",
+    "editor.selectionBackground": "#1034A6",
+    "editor.inactiveSelectionBackground": "#1034A630",
+    "editorCursor.foreground": "#D4AF37",
+    "editorWhitespace.foreground": "#6A6A6A",
+    
+    "sideBar.background": "#3A3A3A",
+    "sideBar.foreground": "#F5E6D3",
+    "sideBar.border": "#2C5234",
+    "sideBarTitle.foreground": "#D4AF37",
+    "sideBarSectionHeader.background": "#4A4A4A",
+    "sideBarSectionHeader.foreground": "#F5E6D3",
+    
+    "activityBar.background": "#2A2A2A",
+    "activityBar.foreground": "#F5E6D3",
+    "activityBar.border": "#2C5234",
+    "activityBarBadge.background": "#D4AF37",
+    "activityBarBadge.foreground": "#4A4A4A",
+    
+    "list.activeSelectionBackground": "#1034A6",
+    "list.activeSelectionForeground": "#F5E6D3",
+    "list.inactiveSelectionBackground": "#5A5A5A",
+    "list.inactiveSelectionForeground": "#F5E6D3",
+    "list.hoverBackground": "#5A5A5A",
+    "list.focusBackground": "#1034A6",
+    "list.focusForeground": "#F5E6D3",
+    
+    "button.background": "#1034A6",
+    "button.foreground": "#F5E6D3",
+    "button.hoverBackground": "#0D2A85",
+    "button.border": "#D4AF37",
+    
+    "input.background": "#5A5A5A",
+    "input.foreground": "#F5E6D3",
+    "input.border": "#2C5234",
+    
+    "tab.activeBackground": "#4A4A4A",
+    "tab.activeForeground": "#F5E6D3",
+    "tab.inactiveBackground": "#3A3A3A",
+    "tab.inactiveForeground": "#A0A0A0",
+    "tab.border": "#2C5234",
+    "tab.activeBorder": "#D4AF37",
+    
+    "titleBar.activeBackground": "#1034A6",
+    "titleBar.activeForeground": "#F5E6D3",
+    "titleBar.inactiveBackground": "#2A2A2A",
+    "titleBar.inactiveForeground": "#8B9BA6",
+    
+    "statusBar.background": "#1034A6",
+    "statusBar.foreground": "#F5E6D3",
+    
+    "panel.background": "#4A4A4A",
+    "panel.border": "#2C5234",
+    "panelTitle.activeBorder": "#D4AF37",
+    
+    "menu.background": "#4A4A4A",
+    "menu.selectionBackground": "#1034A6",
+    "menu.selectionForeground": "#F5E6D3",
+    "menu.border": "#2C5234",
+    
+    "focusBorder": "#D4AF37",
+    "foreground": "#F5E6D3"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#2C5234", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#1034A6", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#E25822"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#D4AF37"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#D4AF37"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#C19A6B", "fontStyle": "bold"}}
+  ]
+}

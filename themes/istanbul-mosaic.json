@@ -1,0 +1,78 @@
+{
+  "name": "Istanbul Mosaic",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F4E8C1",
+    "editor.foreground": "#8B0000",
+    "editor.lineHighlightBackground": "#EBD9B0",
+    "editor.selectionBackground": "#003DA5",
+    "editor.inactiveSelectionBackground": "#003DA550",
+    "editorCursor.foreground": "#E30A17",
+    "editorWhitespace.foreground": "#d4c9a8",
+    
+    "sideBar.background": "#EBD9B0",
+    "sideBar.foreground": "#8B0000",
+    "sideBar.border": "#003DA5",
+    "sideBarTitle.foreground": "#8B0000",
+    "sideBarSectionHeader.background": "#E2CFA0",
+    "sideBarSectionHeader.foreground": "#8B0000",
+    
+    "activityBar.background": "#E2CFA0",
+    "activityBar.foreground": "#8B0000",
+    "activityBar.border": "#003DA5",
+    "activityBarBadge.background": "#E30A17",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#003DA5",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.inactiveSelectionBackground": "#E2CFA0",
+    "list.inactiveSelectionForeground": "#8B0000",
+    "list.hoverBackground": "#EBD9B0",
+    "list.focusBackground": "#003DA5",
+    "list.focusForeground": "#FFFFFF",
+    
+    "button.background": "#E30A17",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#C40A14",
+    "button.border": "#003DA5",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#8B0000",
+    "input.border": "#003DA5",
+    
+    "tab.activeBackground": "#F4E8C1",
+    "tab.activeForeground": "#8B0000",
+    "tab.inactiveBackground": "#E2CFA0",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#003DA5",
+    "tab.activeBorder": "#D4AF37",
+    
+    "titleBar.activeBackground": "#E30A17",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#C40A14",
+    "titleBar.inactiveForeground": "#EBD9B0",
+    
+    "statusBar.background": "#E30A17",
+    "statusBar.foreground": "#FFFFFF",
+    
+    "panel.background": "#F4E8C1",
+    "panel.border": "#003DA5",
+    "panelTitle.activeBorder": "#D4AF37",
+    
+    "menu.background": "#F4E8C1",
+    "menu.selectionBackground": "#003DA5",
+    "menu.selectionForeground": "#FFFFFF",
+    "menu.border": "#003DA5",
+    
+    "focusBorder": "#D4AF37",
+    "foreground": "#8B0000"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#2C5F2D", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#E30A17", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#E97451"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#D4AF37"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#003DA5"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#8B0000", "fontStyle": "bold"}}
+  ]
+}

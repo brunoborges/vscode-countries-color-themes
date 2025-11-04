@@ -1,0 +1,78 @@
+{
+  "name": "Savanna Sunset",
+  "type": "light",
+  "colors": {
+    "editor.background": "#F4E4C1",
+    "editor.foreground": "#000000",
+    "editor.lineHighlightBackground": "#EBD8B0",
+    "editor.selectionBackground": "#FF8C00",
+    "editor.inactiveSelectionBackground": "#FF8C0050",
+    "editorCursor.foreground": "#BB0000",
+    "editorWhitespace.foreground": "#D8CDB0",
+    
+    "sideBar.background": "#EBD8B0",
+    "sideBar.foreground": "#000000",
+    "sideBar.border": "#8B4513",
+    "sideBarTitle.foreground": "#000000",
+    "sideBarSectionHeader.background": "#E2CFA0",
+    "sideBarSectionHeader.foreground": "#000000",
+    
+    "activityBar.background": "#E2CFA0",
+    "activityBar.foreground": "#000000",
+    "activityBar.border": "#8B4513",
+    "activityBarBadge.background": "#BB0000",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FF8C00",
+    "list.activeSelectionForeground": "#000000",
+    "list.inactiveSelectionBackground": "#E2CFA0",
+    "list.inactiveSelectionForeground": "#000000",
+    "list.hoverBackground": "#EBD8B0",
+    "list.focusBackground": "#FF8C00",
+    "list.focusForeground": "#000000",
+    
+    "button.background": "#BB0000",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#990000",
+    "button.border": "#8B4513",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#000000",
+    "input.border": "#8B4513",
+    
+    "tab.activeBackground": "#F4E4C1",
+    "tab.activeForeground": "#000000",
+    "tab.inactiveBackground": "#E2CFA0",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#8B4513",
+    "tab.activeBorder": "#BB0000",
+    
+    "titleBar.activeBackground": "#BB0000",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#990000",
+    "titleBar.inactiveForeground": "#E2CFA0",
+    
+    "statusBar.background": "#006600",
+    "statusBar.foreground": "#FFD700",
+    
+    "panel.background": "#F4E4C1",
+    "panel.border": "#8B4513",
+    "panelTitle.activeBorder": "#FF8C00",
+    
+    "menu.background": "#F4E4C1",
+    "menu.selectionBackground": "#FF8C00",
+    "menu.selectionForeground": "#000000",
+    "menu.border": "#8B4513",
+    
+    "focusBorder": "#FFD700",
+    "foreground": "#000000"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#006600", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#BB0000", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FF8C00"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#FFD700"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#87CEEB"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#8B4513", "fontStyle": "bold"}}
+  ]
+}

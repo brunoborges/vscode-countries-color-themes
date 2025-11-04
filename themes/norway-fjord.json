@@ -1,0 +1,78 @@
+{
+  "name": "Fjord Twilight",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#2C3E50",
+    "editor.foreground": "#FFFFFF",
+    "editor.lineHighlightBackground": "#34495E",
+    "editor.selectionBackground": "#40E0D0",
+    "editor.inactiveSelectionBackground": "#40E0D030",
+    "editorCursor.foreground": "#40E0D0",
+    "editorWhitespace.foreground": "#5A6C7D",
+    
+    "sideBar.background": "#1C2C3C",
+    "sideBar.foreground": "#E8E3D8",
+    "sideBar.border": "#00205B",
+    "sideBarTitle.foreground": "#FFFFFF",
+    "sideBarSectionHeader.background": "#263849",
+    "sideBarSectionHeader.foreground": "#E8E3D8",
+    
+    "activityBar.background": "#1A2A3A",
+    "activityBar.foreground": "#E8E3D8",
+    "activityBar.border": "#00205B",
+    "activityBarBadge.background": "#BA0C2F",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#40E0D0",
+    "list.activeSelectionForeground": "#1C2C3C",
+    "list.inactiveSelectionBackground": "#34495E",
+    "list.inactiveSelectionForeground": "#E8E3D8",
+    "list.hoverBackground": "#34495E",
+    "list.focusBackground": "#40E0D0",
+    "list.focusForeground": "#1C2C3C",
+    
+    "button.background": "#00205B",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#003380",
+    "button.border": "#40E0D0",
+    
+    "input.background": "#34495E",
+    "input.foreground": "#FFFFFF",
+    "input.border": "#00205B",
+    
+    "tab.activeBackground": "#2C3E50",
+    "tab.activeForeground": "#FFFFFF",
+    "tab.inactiveBackground": "#1C2C3C",
+    "tab.inactiveForeground": "#8B9BA6",
+    "tab.border": "#00205B",
+    "tab.activeBorder": "#40E0D0",
+    
+    "titleBar.activeBackground": "#00205B",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#1A2A3A",
+    "titleBar.inactiveForeground": "#8B9BA6",
+    
+    "statusBar.background": "#00205B",
+    "statusBar.foreground": "#FFFFFF",
+    
+    "panel.background": "#2C3E50",
+    "panel.border": "#00205B",
+    "panelTitle.activeBorder": "#40E0D0",
+    
+    "menu.background": "#2C3E50",
+    "menu.selectionBackground": "#40E0D0",
+    "menu.selectionForeground": "#1C2C3C",
+    "menu.border": "#00205B",
+    
+    "focusBorder": "#BA0C2F",
+    "foreground": "#FFFFFF"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#4A7C59", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#BA0C2F", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#E8E3D8"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#40E0D0"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#8B7355"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#FFFFFF", "fontStyle": "bold"}}
+  ]
+}

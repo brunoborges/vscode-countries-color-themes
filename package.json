@@ -1,0 +1,147 @@
+{
+  "name": "world-color-themes",
+  "displayName": "World Color Themes",
+  "description": "A collection of VS Code color themes inspired by countries around the world and classic UI frameworks",
+  "version": "1.0.0",
+  "publisher": "your-publisher-name",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Japanese Zen Garden",
+        "uiTheme": "vs-dark",
+        "path": "./themes/japanese-zen.json"
+      },
+      {
+        "label": "Seoul Neon Nights",
+        "uiTheme": "vs-dark",
+        "path": "./themes/seoul-neon.json"
+      },
+      {
+        "label": "Indian Monsoon",
+        "uiTheme": "vs",
+        "path": "./themes/indian-monsoon.json"
+      },
+      {
+        "label": "Hanoi Silk Road",
+        "uiTheme": "vs",
+        "path": "./themes/vietnam-silk.json"
+      },
+      {
+        "label": "Bangkok Temple",
+        "uiTheme": "vs",
+        "path": "./themes/thailand-temple.json"
+      },
+      {
+        "label": "Aegean Breeze",
+        "uiTheme": "vs",
+        "path": "./themes/aegean-breeze.json"
+      },
+      {
+        "label": "Swedish Midsummer",
+        "uiTheme": "vs",
+        "path": "./themes/swedish-midsummer.json"
+      },
+      {
+        "label": "Nordic Aurora",
+        "uiTheme": "vs-dark",
+        "path": "./themes/iceland-aurora.json"
+      },
+      {
+        "label": "Fjord Twilight",
+        "uiTheme": "vs-dark",
+        "path": "./themes/norway-fjord.json"
+      },
+      {
+        "label": "Highland Mist",
+        "uiTheme": "vs-dark",
+        "path": "./themes/scotland-highland.json"
+      },
+      {
+        "label": "Moroccan Medina",
+        "uiTheme": "vs",
+        "path": "./themes/morocco-medina.json"
+      },
+      {
+        "label": "Istanbul Mosaic",
+        "uiTheme": "vs",
+        "path": "./themes/istanbul-mosaic.json"
+      },
+      {
+        "label": "Egyptian Sunset",
+        "uiTheme": "vs-dark",
+        "path": "./themes/egyptian-sunset.json"
+      },
+      {
+        "label": "Brazilian Carnival",
+        "uiTheme": "vs",
+        "path": "./themes/brazilian-carnival.json"
+      },
+      {
+        "label": "Mexican Fiesta",
+        "uiTheme": "vs",
+        "path": "./themes/mexican-fiesta.json"
+      },
+      {
+        "label": "Incan Heritage",
+        "uiTheme": "vs",
+        "path": "./themes/peruvian-heritage.json"
+      },
+      {
+        "label": "Argentine Tango",
+        "uiTheme": "vs",
+        "path": "./themes/argentine-tango.json"
+      },
+      {
+        "label": "Savanna Sunset",
+        "uiTheme": "vs",
+        "path": "./themes/kenya-savanna.json"
+      },
+      {
+        "label": "Kente Celebration",
+        "uiTheme": "vs",
+        "path": "./themes/ghana-kente.json"
+      },
+      {
+        "label": "Outback Dreams",
+        "uiTheme": "vs",
+        "path": "./themes/australia-outback.json"
+      }
+    ]
+  },
+  "keywords": [
+    "theme",
+    "country",
+    "world",
+    "international",
+    "cultural",
+    "swing",
+    "japan",
+    "korea",
+    "india",
+    "vietnam",
+    "thailand",
+    "greece",
+    "sweden",
+    "iceland",
+    "norway",
+    "scotland",
+    "morocco",
+    "turkey",
+    "egypt",
+    "brazil",
+    "mexico",
+    "peru",
+    "argentina",
+    "kenya",
+    "ghana",
+    "australia",
+    "light",
+    "dark"
+  ]
+}

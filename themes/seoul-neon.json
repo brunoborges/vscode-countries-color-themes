@@ -1,0 +1,78 @@
+{
+  "name": "Seoul Neon Nights",
+  "type": "dark",
+  "colors": {
+    "editor.background": "#1A1A2E",
+    "editor.foreground": "#E0E1DD",
+    "editor.lineHighlightBackground": "#252538",
+    "editor.selectionBackground": "#FF006E",
+    "editor.inactiveSelectionBackground": "#FF006E30",
+    "editorCursor.foreground": "#06FFA5",
+    "editorWhitespace.foreground": "#3A3A4E",
+    
+    "sideBar.background": "#16162A",
+    "sideBar.foreground": "#E0E1DD",
+    "sideBar.border": "#3A5A40",
+    "sideBarTitle.foreground": "#06FFA5",
+    "sideBarSectionHeader.background": "#1A1A2E",
+    "sideBarSectionHeader.foreground": "#E0E1DD",
+    
+    "activityBar.background": "#12121E",
+    "activityBar.foreground": "#E0E1DD",
+    "activityBar.border": "#3A5A40",
+    "activityBarBadge.background": "#FF006E",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FF006E",
+    "list.activeSelectionForeground": "#FFFFFF",
+    "list.inactiveSelectionBackground": "#252538",
+    "list.inactiveSelectionForeground": "#E0E1DD",
+    "list.hoverBackground": "#252538",
+    "list.focusBackground": "#FF006E",
+    "list.focusForeground": "#FFFFFF",
+    
+    "button.background": "#8338EC",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#6C2EC0",
+    "button.border": "#06FFA5",
+    
+    "input.background": "#252538",
+    "input.foreground": "#E0E1DD",
+    "input.border": "#3A5A40",
+    
+    "tab.activeBackground": "#1A1A2E",
+    "tab.activeForeground": "#E0E1DD",
+    "tab.inactiveBackground": "#12121E",
+    "tab.inactiveForeground": "#8B9BA6",
+    "tab.border": "#3A5A40",
+    "tab.activeBorder": "#06FFA5",
+    
+    "titleBar.activeBackground": "#12121E",
+    "titleBar.activeForeground": "#06FFA5",
+    "titleBar.inactiveBackground": "#0A0A12",
+    "titleBar.inactiveForeground": "#8B9BA6",
+    
+    "statusBar.background": "#FF006E",
+    "statusBar.foreground": "#FFFFFF",
+    
+    "panel.background": "#1A1A2E",
+    "panel.border": "#3A5A40",
+    "panelTitle.activeBorder": "#06FFA5",
+    
+    "menu.background": "#1A1A2E",
+    "menu.selectionBackground": "#FF006E",
+    "menu.selectionForeground": "#FFFFFF",
+    "menu.border": "#3A5A40",
+    
+    "focusBorder": "#06FFA5",
+    "foreground": "#E0E1DD"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#3A5A40", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#8338EC", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FFBE0B"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#FB5607"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#06FFA5"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#FF006E", "fontStyle": "bold"}}
+  ]
+}

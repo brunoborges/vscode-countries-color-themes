@@ -1,0 +1,78 @@
+{
+  "name": "Brazilian Carnival",
+  "type": "light",
+  "colors": {
+    "editor.background": "#FFFFFF",
+    "editor.foreground": "#002776",
+    "editor.lineHighlightBackground": "#FFFEF8",
+    "editor.selectionBackground": "#FFDF00",
+    "editor.inactiveSelectionBackground": "#FFDF0050",
+    "editorCursor.foreground": "#E91E63",
+    "editorWhitespace.foreground": "#E0E0E0",
+    
+    "sideBar.background": "#FFFEF8",
+    "sideBar.foreground": "#002776",
+    "sideBar.border": "#009C3B",
+    "sideBarTitle.foreground": "#002776",
+    "sideBarSectionHeader.background": "#FFF9E6",
+    "sideBarSectionHeader.foreground": "#002776",
+    
+    "activityBar.background": "#FFF9E6",
+    "activityBar.foreground": "#002776",
+    "activityBar.border": "#009C3B",
+    "activityBarBadge.background": "#E91E63",
+    "activityBarBadge.foreground": "#FFFFFF",
+    
+    "list.activeSelectionBackground": "#FFDF00",
+    "list.activeSelectionForeground": "#002776",
+    "list.inactiveSelectionBackground": "#FFF9E6",
+    "list.inactiveSelectionForeground": "#002776",
+    "list.hoverBackground": "#FFFEF8",
+    "list.focusBackground": "#FFDF00",
+    "list.focusForeground": "#002776",
+    
+    "button.background": "#009C3B",
+    "button.foreground": "#FFFFFF",
+    "button.hoverBackground": "#007A2E",
+    "button.border": "#002776",
+    
+    "input.background": "#FFFFFF",
+    "input.foreground": "#002776",
+    "input.border": "#009C3B",
+    
+    "tab.activeBackground": "#FFFFFF",
+    "tab.activeForeground": "#002776",
+    "tab.inactiveBackground": "#FFF9E6",
+    "tab.inactiveForeground": "#666666",
+    "tab.border": "#009C3B",
+    "tab.activeBorder": "#E91E63",
+    
+    "titleBar.activeBackground": "#009C3B",
+    "titleBar.activeForeground": "#FFDF00",
+    "titleBar.inactiveBackground": "#007A2E",
+    "titleBar.inactiveForeground": "#E0E0E0",
+    
+    "statusBar.background": "#009C3B",
+    "statusBar.foreground": "#FFDF00",
+    
+    "panel.background": "#FFFFFF",
+    "panel.border": "#009C3B",
+    "panelTitle.activeBorder": "#E91E63",
+    
+    "menu.background": "#FFFFFF",
+    "menu.selectionBackground": "#FFDF00",
+    "menu.selectionForeground": "#002776",
+    "menu.border": "#009C3B",
+    
+    "focusBorder": "#E91E63",
+    "foreground": "#002776"
+  },
+  "tokenColors": [
+    {"scope": ["comment"], "settings": {"foreground": "#009C3B", "fontStyle": "italic"}},
+    {"scope": ["keyword"], "settings": {"foreground": "#002776", "fontStyle": "bold"}},
+    {"scope": ["string"], "settings": {"foreground": "#FF6B35"}},
+    {"scope": ["constant.numeric"], "settings": {"foreground": "#8B4789"}},
+    {"scope": ["entity.name.function"], "settings": {"foreground": "#1DE9B6"}},
+    {"scope": ["entity.name.type"], "settings": {"foreground": "#E91E63", "fontStyle": "bold"}}
+  ]
+}
